@@ -1,0 +1,14 @@
+{
+  "name": "omp-forge",
+  "version": "1.0.0",
+  "description": "Forge — OpenAI-compatible image generation, img2img, and design reference tools for Oh My Pi",
+  "omp": {
+    "extensions": [
+      "./index.ts"
+    ]
+  },
+  "dependencies": {
+    "duckduckgo-search": "^1.0.7",
+    "puppeteer-core": "^25.7.0"
+  }
+}
